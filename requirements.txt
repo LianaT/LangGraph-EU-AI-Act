@@ -1,0 +1,15 @@
+streamlit==1.41.0
+langchain==0.2.16
+langchain-core==0.2.43
+langchain-community==0.2.16
+langchain-openai==0.1.22
+langgraph==0.2.16
+chromadb==0.4.24
+python-dotenv==1.0.1
+PyPDF2==3.0.1
+torch==2.5.1
+transformers==4.46.3
+sentence-transformers==3.0.1
+openai==1.57.2
+psutil>=6.0.0
+plotly>=5.24.1
