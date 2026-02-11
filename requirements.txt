@@ -1,6 +1,6 @@
 streamlit==1.41.0
 langchain==0.2.16
-langchain-core==0.2.43
+langchain-core==1.2.11
 langchain-community==0.2.16
 langchain-openai==0.1.22
 langgraph==0.2.16
